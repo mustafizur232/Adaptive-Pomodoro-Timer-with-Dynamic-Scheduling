@@ -8,7 +8,7 @@ SETTINGS_FILE = "pomodoro_settings.json"
 MIN_WORK_MINUTES = 2
 MAX_WORK_MINUTES = 60
 MIN_BREAK_MINUTES = 1
-MAX_BREAK_MINUTES = 20
+MAX_BREAK_MINUTES = 22
 MAX_RATING_HISTORY = 10  # how many past ratings we consider
 
 
